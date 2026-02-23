@@ -21,23 +21,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: 'Sof Mebel - Premium mebel showroom',
   description: "Sof Mebel bilan zamonaviy va sifatli mebellar orqali uyingizga yangi hayot bag'ishlang. 500+ mahsulot, 24/7 qo'llab-quvvatlash.",
-  icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
-  },
+
 }
 
 export default function RootLayout({
